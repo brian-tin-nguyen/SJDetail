@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.local
+.env*
+
+# FastAPI / uvicorn
+*.log
+
+# Mac
+.DS_Store
+
+# uv
+.python-version
