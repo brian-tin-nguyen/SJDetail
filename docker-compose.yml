@@ -1,0 +1,10 @@
+services:
+  frontend:
+    build: ./frontend-nextjs
+    ports:
+      - "3000:3000"
+
+  backend:
+    build: ./backend-fastapi
+    ports:
+      - "8000:8000"
